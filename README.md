@@ -148,6 +148,7 @@ Create both Bots, then put them in one thread.
 | [Bug Reproduction](bots/development/bug-reproduction/) | staging repro packs | the ticket gets a repro pack, not a guess in the comments | [PROFILE.md](bots/development/bug-reproduction/PROFILE.md) |
 | [Repo Hardener](bots/development/repo-hardener/) | GitHub security and hygiene review | the hygiene review is issues and PRs, not a push to main | [PROFILE.md](bots/development/repo-hardener/PROFILE.md) |
 | [Deploy Watch](bots/development/deploy-watch/) | CI and deploy status from GitHub and Slack | the status board is a read, not a merge or a ship | [PROFILE.md](bots/development/deploy-watch/PROFILE.md) |
+| [BlindOracle Trust Check](bots/development/blindoracle-trust-check/) | agent reputation + proof verification | check the record before you trust an agent, and the Bot can never spend | [PROFILE.md](bots/development/blindoracle-trust-check/PROFILE.md) |
 | [Query Helper](bots/development/query-helper/) | explain or write SQL from a schema or pasted query | the SQL stays a draft, never a write against a live database | [PROFILE.md](bots/development/query-helper/PROFILE.md) |
 
 ## Submit your bot

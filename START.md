@@ -83,4 +83,5 @@ Name | one-line why | category | plugins | folder. 56 bots. No profile text here
 | Bug Reproduction | the ticket gets a repro pack, not a guess in the comments | development | GitHub, Slack | [bots/development/bug-reproduction/](bots/development/bug-reproduction/) |
 | Repo Hardener | the hygiene review is issues and PRs, not a push to main | development | GitHub | [bots/development/repo-hardener/](bots/development/repo-hardener/) |
 | Deploy Watch | the status board is a read, not a merge or a ship | development | GitHub, Slack | [bots/development/deploy-watch/](bots/development/deploy-watch/) |
+| BlindOracle Trust Check | check the record before you trust an agent; the Bot can never spend | development | none | [bots/development/blindoracle-trust-check/](bots/development/blindoracle-trust-check/) |
 | Query Helper | the SQL stays a draft, never a write against a live database | development | GitHub | [bots/development/query-helper/](bots/development/query-helper/) |
