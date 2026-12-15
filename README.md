@@ -158,6 +158,7 @@ Add `bots/[category]/[slug]/{PROFILE.md,SETUP.md,README.md}`, add a `bots.json` 
 
 - [Grok Bot](https://x.ai/bot)
 - [Use cases](https://docs.x.ai/grok-bot/use-cases)
+- [GBotRanked](https://gbotranked.com): safety scores for public Grok Bot templates and plugins
 
 ## License
 
